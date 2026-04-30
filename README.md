@@ -36,6 +36,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 - [Suno](https://www.suno.ai) - AI-powered platform for generating complete songs with vocals and instruments.
 - [tuneflow-py](https://github.com/tuneflow/tuneflow-py) - Python SDK for AI-powered music production plugins.
 - [Udio](https://udio.com) - AI-powered music creation with instrument and vocal synthesis.
+- [voicetoinstrument.com](https://voicetoinstrument.com) - AI-powered tool to convert voice into instrumental tracks for music production.
 
 ## Music Programming Languages & Environments
 
